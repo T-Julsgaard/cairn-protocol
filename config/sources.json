@@ -1,0 +1,63 @@
+{
+  "$comment": "Sources synced by `node src/cli.js sync`. Public sources replay recorded fixtures by default (no network); `--live` fetches read-only over HTTPS from allow-listed hosts. Private local research folders go in config/sources.local.json (git-ignored), which sync merges into this list.",
+  "sources": [
+    {
+      "id": "theoremdb",
+      "adapter": "theoremdb",
+      "name": "TheoremDB",
+      "homepage": "https://theoremdb.org",
+      "config": {
+        "directoryOffsets": [0, 100],
+        "statements": ["apn-permutation-f256", "erdos-straus-conjecture"],
+        "searchQueries": { "apn-permutation-f256": "apn", "erdos-straus-conjecture": "Erdos-Straus" }
+      }
+    },
+    {
+      "id": "erdosproblems",
+      "adapter": "erdosproblems",
+      "name": "Erdős Problems (teorth/erdosproblems)",
+      "homepage": "https://www.erdosproblems.com",
+      "config": { "sourceVersion": "5b5a9d2e7a22f04d66590a1a666d89fa15043d7c" }
+    },
+    {
+      "id": "formal-conjectures",
+      "adapter": "formal-conjectures",
+      "name": "Formal Conjectures (Google DeepMind)",
+      "homepage": "https://github.com/google-deepmind/formal-conjectures",
+      "config": { "collections": ["Erdős Problems"], "sourceVersion": "fd5737c67684dc91279cdb2d54f7627e5e924b3c" }
+    },
+    {
+      "id": "left-to-solve",
+      "adapter": "left-to-solve",
+      "name": "Left to Solve",
+      "homepage": "https://lefttosolve.com",
+      "config": {
+        "queries": [ { "source": "Erdős Problems", "limit": 100 }, { "q": "APN", "limit": 50 } ],
+        "problems": ["Erdos64.erdos_64", "Erdos4.erdos_4", "aist-apn-x3-trace-ccz-permutation"],
+        "briefs": true
+      }
+    },
+    {
+      "id": "cairn-examples",
+      "adapter": "crrp-folder",
+      "name": "CRRP protocol examples",
+      "config": { "path": "protocol/examples" }
+    },
+    {
+      "id": "cst-example",
+      "adapter": "conjecture-search-template",
+      "name": "conjecture-search-template worked example",
+      "homepage": "https://github.com/human-ai-mathematics/conjecture-search-template",
+      "config": {
+        "repo": "human-ai-mathematics/conjecture-search-template",
+        "commit": "3d6708a86c1aa895d890b09cf26e84579c807765",
+        "root": "example",
+        "namespace": "conjecture-search-template.example",
+        "platformName": "conjecture-search-template (worked example)",
+        "titlePrefix": "Template example node",
+        "target": "conj:example",
+        "tags": ["example"]
+      }
+    }
+  ]
+}

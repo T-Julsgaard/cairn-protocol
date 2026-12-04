@@ -1,0 +1,36 @@
+{
+  "crrp": "0.1",
+  "type": "statement",
+  "id": "crrp:example.org:statement/apn-permutation-dim-8",
+  "title": "Existence of an APN permutation of F_2^8",
+  "statement_kind": "open_problem",
+  "statement": {
+    "text": "Does there exist a permutation $F$ of $\\mathbb{F}_2^8$ that is almost perfect nonlinear (APN), i.e. for every nonzero $a$ and every $b$ the equation $F(x+a)+F(x)=b$ has at most $2$ solutions?",
+    "format": "markdown+tex"
+  },
+  "summary": "Whether an APN permutation exists in even dimension 8. APN permutations are known in odd dimensions and, by a 2010 construction of Browning, Dillon, McQuistan and Wolfe, in dimension 6; dimension 8 is open.",
+  "alternative_formulations": [
+    {
+      "statement": { "text": "Is there a bijection on 256 elements with differential uniformity 2?", "format": "text" },
+      "relation": "equivalent",
+      "justification": "Differential uniformity 2 is the definition of APN over F_2^n."
+    }
+  ],
+  "identifiers": [
+    { "scheme": "x-example", "value": "apn8", "note": "Illustrative identifier only." }
+  ],
+  "subject": { "msc2020": ["94A60", "11T71", "05B10"], "keywords": ["APN function", "differential uniformity", "S-box", "big APN problem"] },
+  "status": { "value": "open", "as_of": "2026-12-02", "reported_by": "example" },
+  "references": [
+    { "citation": "K. A. Browning, J. F. Dillon, M. T. McQuistan, A. J. Wolfe, An APN permutation in dimension six, Contemporary Mathematics 518 (2010).", "identifiers": [ { "scheme": "doi", "value": "10.1090/conm/518/10194" } ] }
+  ],
+  "provenance": {
+    "origin": { "platform": "CRRP examples", "retrieval": { "method": "manual" } },
+    "contributors": [ { "kind": "ai_agent", "role": "author", "model": { "provider": "Anthropic", "name": "Claude" } } ],
+    "human_involvement": "prompted",
+    "created_at": "2026-12-02",
+    "license": { "spdx": "CC0-1.0", "redistribution": "full" }
+  },
+  "visibility": { "level": "public" },
+  "tags": ["example"]
+}

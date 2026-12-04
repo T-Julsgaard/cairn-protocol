@@ -1,0 +1,34 @@
+{
+  "crrp": "0.1",
+  "type": "process",
+  "id": "crrp:example.org:process/apn8-rank-one-switching",
+  "title": "Rank-one switching from quadratic APN seeds (illustrative)",
+  "process_kind": "approach",
+  "about": ["crrp:example.org:statement/apn-permutation-dim-8"],
+  "summary": "Tried to reach an APN permutation in dimension 8 by rank-one output switching from known quadratic APN functions. Stopped: in even dimension an APN permutation cannot keep a nonzero quadratic component, so low-rank perturbations of quadratic seeds cannot directly give a permutation.",
+  "lesson": "Do not retry rank-one switching of quadratic seeds as a direct route to an 8-bit APN permutation; it does not exclude later CCZ transformations or higher-rank changes.",
+  "method": { "description": "Solve the linear system characterizing APN-preserving rank-one switches for each seed and direction.", "techniques": ["switching", "linear-algebra", "ccz-equivalence"] },
+  "scope": {
+    "coverage": "Rank-one output switches of the inspected quadratic seeds, one direction at a time.",
+    "restrictions": ["quadratic seeds only", "rank-one switches only"],
+    "exhaustive": false
+  },
+  "outcome": {
+    "status": "abandoned",
+    "reason": "Structural barrier: an even-dimensional APN permutation has no nonzero quadratic component.",
+    "failure_mode": "obstruction_proved",
+    "applicability": "Any route that perturbs a quadratic APN function by a low output-rank change and expects a permutation directly.",
+    "invalidators": ["An error in the component argument", "A route that applies a CCZ transformation after switching"],
+    "untried_branches": ["Higher-rank changes", "Non-quadratic seeds"]
+  },
+  "next_steps": [ { "text": "Consider non-quadratic seeds or genuinely higher-rank modifications.", "priority": "medium", "status": "proposed" } ],
+  "links": [ { "rel": "about", "target": "crrp:example.org:statement/apn-permutation-dim-8" } ],
+  "provenance": {
+    "origin": { "platform": "CRRP examples", "retrieval": { "method": "manual" } },
+    "contributors": [ { "kind": "ai_agent", "role": "author" } ],
+    "human_involvement": "prompted",
+    "license": { "spdx": "CC0-1.0", "redistribution": "full" }
+  },
+  "visibility": { "level": "public" },
+  "tags": ["example"]
+}

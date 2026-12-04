@@ -1,0 +1,1527 @@
+{
+ "total": 2068,
+ "upstream": {
+  "repo": "https://github.com/google-deepmind/formal-conjectures",
+  "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+ },
+ "items": [
+  {
+   "claimed": false,
+   "id": "Erdos4.erdos_4",
+   "title": "Erdős Problem 4",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 67,
+   "prize": "$10,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos90.sawin_lattice_reduction",
+   "title": "Sawin's Lemma 2: lattice geometry of unit distances",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Convex & Discrete Geometry"
+   ],
+   "difficulty": 65,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos90.erdos_90",
+   "title": "Erdős Problem 90: The unit distance problem",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Convex & Discrete Geometry"
+   ],
+   "difficulty": 63,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos142.erdos_142",
+   "title": "Erdős Problem 142",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 83,
+   "prize": "$10,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos20.erdos_20",
+   "title": "Erdős Problem 20",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 79,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos30.erdos_30",
+   "title": "Erdős Problem 30",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 78,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos52.erdos_52",
+   "title": "Erdős Problem 52",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 77,
+   "prize": "$250",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos64.erdos_64",
+   "title": "Erdős Problem 64",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 68,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 3,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos592.erdos_592",
+   "title": "Erdős Problem 592",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Logic & Foundations"
+   ],
+   "difficulty": 77,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 1,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos1135.erdos_1135",
+   "title": "Erdős Problem 1135",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Dynamical Systems",
+    "Number Theory"
+   ],
+   "difficulty": 76,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos28.erdos_28",
+   "title": "Erdős Problem 28",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 76,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 1,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos19.erdos_19",
+   "title": "Erdős Problem 19",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 66,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 2,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos138.monoAP_guarantee_set_nonempty",
+   "title": "Erdős Problem 138",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 60,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos39.erdos_39",
+   "title": "Erdős Problem 39",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 75,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos40.erdos_40",
+   "title": "Erdős Problem 40",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 75,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos41.erdos_41",
+   "title": "Erdős Problem 41",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 75,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos500.erdos_500",
+   "title": "Erdős Problem 500",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 75,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos564.erdos_564",
+   "title": "Erdős Problem 564",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 75,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos593.erdos_593",
+   "title": "Erdős Problem 593 ($500)",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 75,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos601.erdos_601",
+   "title": "Erdős Problem 601",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 75,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos66.erdos_66",
+   "title": "Erdős Problem 66",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 75,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 1,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos712.erdos_712",
+   "title": "Erdős Problem 712",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 75,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos89.erdos_89",
+   "title": "Erdős Problem 89",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Convex & Discrete Geometry"
+   ],
+   "difficulty": 75,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos165.erdos_165",
+   "title": "Erdős Problem 165",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 74,
+   "prize": "$250",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos18.erdos_18a",
+   "title": "Conjecture 1.",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 74,
+   "prize": "$250",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos18.erdos_18b",
+   "title": "Conjecture 2.",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 74,
+   "prize": "$250",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos18.erdos_18c",
+   "title": "Conjecture 3.",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 74,
+   "prize": "$250",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos107.erdos_107",
+   "title": "Erdős Problem 107",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Convex & Discrete Geometry"
+   ],
+   "difficulty": 65,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos114.erdos_114",
+   "title": "Erdős Problem 114",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Complex Analysis",
+    "Measure & Integration"
+   ],
+   "difficulty": 65,
+   "prize": "$250",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos128.erdos_128",
+   "title": "Erdős Problem 128",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 65,
+   "prize": "$250",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 1,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos146.erdos_146",
+   "title": "Erdős Problem 146",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 60,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos67.erdos_67",
+   "title": "The Erdős discrepancy problem",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 59,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos18.erdos_18_vose",
+   "title": "Vose's Theorem.",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 58,
+   "prize": "$250",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos77.erdos_77",
+   "title": "Erdős Problem 77",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 74,
+   "prize": "$250",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos50.erdos_50",
+   "title": "Erdős Problem 50 — erdos 50",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 73,
+   "prize": "$250",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos595.erdos_595",
+   "title": "Erdős Problem 595 ($250)",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 73,
+   "prize": "$250",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos97.erdos_97",
+   "title": "Erdős Problem 97",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Convex & Discrete Geometry"
+   ],
+   "difficulty": 73,
+   "prize": "$100",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos7.erdos_7",
+   "title": "Erdős Problem 7",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 61,
+   "prize": "$25",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 1,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos50.erdos_50_schoenberg",
+   "title": "Erdős Problem 50 — erdos 50 schoenberg",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 57,
+   "prize": "$250",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos50.erdos_50_singular",
+   "title": "Erdős Problem 50 — erdos 50 singular",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 57,
+   "prize": "$250",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos591.erdos_591",
+   "title": "Erdős Problem 591",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Logic & Foundations"
+   ],
+   "difficulty": 57,
+   "prize": "$250",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos78.erdos_78",
+   "title": "Erdős Problem 78",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics",
+    "Computer Science"
+   ],
+   "difficulty": 72,
+   "prize": "$100",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos86.erdos_86",
+   "title": "Erdős Problem 86",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 72,
+   "prize": "$100",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos104.erdos_104",
+   "title": "Erdős Problem 104",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Convex & Discrete Geometry"
+   ],
+   "difficulty": 71,
+   "prize": "$100",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos120.erdos_120",
+   "title": "Erdős Problem 120",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics",
+    "Measure & Integration"
+   ],
+   "difficulty": 71,
+   "prize": "$100",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos241.erdos_241",
+   "title": "Erdős Problem 241",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 71,
+   "prize": "$100",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos647.erdos_647",
+   "title": "Erdős Problem 647",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 60,
+   "prize": "£25",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 1,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos4.erdos_4.variants.rankin",
+   "title": "Erdős Problem 4 — rankin",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 55,
+   "prize": "$10,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos90.erdos_90.variants.sawin_explicit",
+   "title": "Sawin's explicit exponent.",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Convex & Discrete Geometry"
+   ],
+   "difficulty": 51,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 1,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos99.erdos_99",
+   "title": "Erdős Problem 99",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Convex & Discrete Geometry"
+   ],
+   "difficulty": 72,
+   "prize": "$100",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos101.erdos_101",
+   "title": "Erdős Problem 101",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Convex & Discrete Geometry"
+   ],
+   "difficulty": 71,
+   "prize": "$100",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 1,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos1029.erdos_1029",
+   "title": "Erdős Problem 1029",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 71,
+   "prize": "$100",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 1,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos142.erdos_142.variants.isTheta",
+   "title": "Erdős Problem 142 — isTheta",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 71,
+   "prize": "$10,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos142.erdos_142.variants.lower",
+   "title": "Erdős Problem 142 — lower",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 71,
+   "prize": "$10,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos142.erdos_142.variants.three",
+   "title": "Erdős Problem 142 — three",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 71,
+   "prize": "$10,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos159.erdos_159",
+   "title": "Erdős Problem 159",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 71,
+   "prize": "$100",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos588.erdos_588",
+   "title": "Erdős Problem 588",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Convex & Discrete Geometry"
+   ],
+   "difficulty": 71,
+   "prize": "$100",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 1,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos32.erdos_32",
+   "title": "Erdős Problem 32",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 69,
+   "prize": "$50",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos661.erdos_661",
+   "title": "Erdős Problem 661",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Convex & Discrete Geometry"
+   ],
+   "difficulty": 69,
+   "prize": "$50",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos3.erdos_3.variants.gowers",
+   "title": "Erdős Problem 3 — gowers",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 53,
+   "prize": "$5,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos3.erdos_3.variants.green_tao",
+   "title": "Erdős Problem 3 — green tao",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 53,
+   "prize": "$5,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos3.erdos_3.variants.kelley_meka",
+   "title": "Erdős Problem 3 — kelley meka",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 53,
+   "prize": "$5,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos3.erdos_3.variants.leng_sah_sawhney",
+   "title": "Erdős Problem 3 — leng sah sawhney",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 53,
+   "prize": "$5,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos633.erdos_633",
+   "title": "Erdős Problem 633 — erdos 633",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Combinatorics",
+    "Geometry"
+   ],
+   "difficulty": 52,
+   "prize": "$25",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos633.exists_isSimiliCuttable_iff_ne_zero_two_three_five",
+   "title": "Erdős Problem 633 — exists isSimiliCuttable iff ne zero two three five",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Combinatorics",
+    "Geometry"
+   ],
+   "difficulty": 52,
+   "prize": "$25",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos633.IsSimiliCuttable.of_ne_zero_two_three_five",
+   "title": "Erdős Problem 633 — of ne zero two three five",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Combinatorics",
+    "Geometry"
+   ],
+   "difficulty": 52,
+   "prize": "$25",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos30.erdos_30.variants.O_one",
+   "title": "Erdős Problem 30 — O one",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 66,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos423.erdos_423",
+   "title": "Erdős Problem 423",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics",
+    "Number Theory"
+   ],
+   "difficulty": 63,
+   "prize": null,
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos686.erdos_686",
+   "title": "Erdős Problem 686",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 63,
+   "prize": null,
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos396.erdos_396",
+   "title": "Erdős Problem 396",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 62,
+   "prize": null,
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos488.erdos_488",
+   "title": "Erdős Problem 488",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Combinatorics",
+    "Number Theory"
+   ],
+   "difficulty": 54,
+   "prize": null,
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos707.erdos_707.variants.counterexample_hall",
+   "title": "Erdős Problem 707: Embedding Sidon Sets in Perfect Difference Sets — counterexample hall",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Combinatorics",
+    "Number Theory"
+   ],
+   "difficulty": 51,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos707.erdos_707.variants.counterexample_mian_chowla",
+   "title": "Erdős Problem 707: Embedding Sidon Sets in Perfect Difference Sets — counterexample mian chowla",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Combinatorics",
+    "Number Theory"
+   ],
+   "difficulty": 51,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos707.erdos_707.variants.counterexample_prime",
+   "title": "Erdős Problem 707: Embedding Sidon Sets in Perfect Difference Sets — counterexample prime",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Combinatorics",
+    "Number Theory"
+   ],
+   "difficulty": 51,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos707.erdos_707.variants.prime",
+   "title": "Erdős Problem 707: Embedding Sidon Sets in Perfect Difference Sets — prime",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Combinatorics",
+    "Number Theory"
+   ],
+   "difficulty": 51,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos707.erdos_707.variants.singer_construction",
+   "title": "Erdős Problem 707: Embedding Sidon Sets in Perfect Difference Sets — singer construction",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Combinatorics",
+    "Number Theory"
+   ],
+   "difficulty": 51,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos707.erdos_707.variants.small_sidon_sets",
+   "title": "Erdős Problem 707: Embedding Sidon Sets in Perfect Difference Sets — small sidon sets",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Combinatorics",
+    "Number Theory"
+   ],
+   "difficulty": 51,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos30.erdos_30.variants.balogh_furedi_roy",
+   "title": "Erdős Problem 30 — balogh furedi roy",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 50,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos30.erdos_30.variants.carter_hunter_obryant",
+   "title": "Erdős Problem 30 — carter hunter obryant",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 50,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos30.erdos_30.variants.erdos_turan",
+   "title": "Erdős Problem 30 — erdos turan",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 50,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos30.erdos_30.variants.isEquivalent_sqrt",
+   "title": "Erdős Problem 30 — isEquivalent sqrt",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 50,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos30.erdos_30.variants.lindstrom",
+   "title": "Erdős Problem 30 — lindstrom",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 50,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos30.erdos_30.variants.obryant",
+   "title": "Erdős Problem 30 — obryant",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 50,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos30.erdos_30.variants.singer",
+   "title": "Erdős Problem 30 — singer",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 50,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos1041.exists_connected_component_contains_two_roots",
+   "title": "Erdős–Herzog–Piranian Component Lemma",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Several Complex Variables"
+   ],
+   "difficulty": 37,
+   "prize": null,
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos848.erdos_848",
+   "title": "Erdős Problem 848",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 36,
+   "prize": null,
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos82.erdos_82",
+   "title": "Erdős Problem 82",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 62,
+   "prize": null,
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos1026.erdos_1026",
+   "title": "Erdős Problem 1026",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 46,
+   "prize": null,
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos1191.erdos_1191.parts.i",
+   "title": "Erdős Problem 1191 — i",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics",
+    "Number Theory"
+   ],
+   "difficulty": 77,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos1191.erdos_1191.parts.ii",
+   "title": "Erdős Problem 1191 — ii",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Combinatorics",
+    "Number Theory"
+   ],
+   "difficulty": 77,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos687.erdos_687.parts.i",
+   "title": "Erdős Problem 687 — i",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 77,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos687.erdos_687.parts.iii",
+   "title": "Erdős Problem 687 — iii",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 77,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos1052.erdos_1052",
+   "title": "Erdős Problem 1052",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 65,
+   "prize": "$10",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 1,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos687.erdos_687.variants.maier_pomerance",
+   "title": "Erdős Problem 687 — maier pomerance",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 65,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos138.erdos_138.variants.quotient",
+   "title": "Erdős Problem 138 — quotient",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 64,
+   "prize": "$500",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos951.erdos_951",
+   "title": "Erdős Problem 951",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 62,
+   "prize": null,
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos287.erdos_287",
+   "title": "Erdős Problem 287",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 53,
+   "prize": null,
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos242.erdos_242",
+   "title": "Erdős Problem 242",
+   "source": "Erdős Problems",
+   "kind": "open",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 52,
+   "prize": null,
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "Erdos1191.erdos_1191.variants.liminf_le",
+   "title": "Erdős Problem 1191 — liminf le",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Combinatorics",
+    "Number Theory"
+   ],
+   "difficulty": 49,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": true
+  },
+  {
+   "claimed": false,
+   "id": "Erdos687.erdos_687.variants.fgkmt",
+   "title": "Erdős Problem 687 — fgkmt",
+   "source": "Erdős Problems",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 49,
+   "prize": "$1,000",
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  }
+ ]
+}

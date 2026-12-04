@@ -1,0 +1,79 @@
+# SYNTHETIC TEST FIXTURE. Not a real project. It fills in the formalization.yaml v0.4
+# template (mathlib-initiative/formalization.yaml) so the Cairn adapter can be tested.
+# All names, declarations and numbers below are invented.
+version: "v0.4"
+
+project:
+  name: "Synthetic: small-dimension APN facts"
+  description: "Synthetic example: Lean statements of two small-dimension APN facts, used only to test Cairn."
+  authors: ["Example Author"]
+  responsible_maintainers: ["Example Author"]
+  license: "Apache-2.0"
+
+sources:
+  - title: "Synthetic source note on APN functions in dimension 3"
+    authors: ["Example Author"]
+    id: "https://example.org/synthetic-apn-note"
+    type: "web post"
+    location: "Theorem 1 and Proposition 2"
+    relationship: "formalizes"
+    author_endorsement: "n/a"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["94A60", "11T71"]
+
+status:
+  scope: "Two results from the synthetic source note; dimension 3 only."
+  sorry_count: 1
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound", "sorryAx"]
+  main_results:
+  - declaration: "Synthetic.APN.cube_apn_dim3"
+    file: "Synthetic/APN/Cube.lean"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator/cube.json"
+  - declaration: "Synthetic.APN.inverse_not_apn_dim4"
+    file: "Synthetic/APN/Inverse.lean"
+    sorry_count: 1
+    axioms: ["propext", "sorryAx"]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["example-model-1"]
+      framework: "Example harness"
+      tool_setup: "Lean language server plus a search tool"
+      cost:
+        wall_time: "6 hours"
+        spend_usd: "$12 API credits"
+        hardware: "API-only"
+      prompting_notes: "Agent was given the source note and asked to state and prove each result."
+    - method: "manual"
+      models: []
+      framework: ""
+      tool_setup: "Lean 4 with Mathlib"
+  spend_usd: "$12"
+  notes: "Synthetic example."
+
+fidelity:
+  divergences: "Stated over ZMod 2 vectors rather than the field with 8 elements."
+
+review:
+  status: "agent-reviewed"
+  reviewers: ["example-model-1 (fresh context)"]
+  notes: "Synthetic example."
+
+alignment:
+  namespace: "Synthetic.APN"
+  statements:
+    - source: "Theorem 1: the cube map is APN on the 8-element field"
+      lean: "Synthetic.APN.cube_apn_dim3"
+      module: "Synthetic/APN/Cube.lean"
+      status: "proved"
+    - source: "Proposition 2: the inverse map is not APN in dimension 4"
+      lean: "Synthetic.APN.inverse_not_apn_dim4"
+      module: "Synthetic/APN/Inverse.lean"
+      status: "in-progress"
+      note: "One sorry remains."

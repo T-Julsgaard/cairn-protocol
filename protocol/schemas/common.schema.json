@@ -1,0 +1,175 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:crrp:0.1:common",
+  "title": "CRRP v0.1 common definitions",
+  "description": "Shared building blocks for all Cairn Research Record Protocol (CRRP) records. The urn:crrp namespace is provisional and unregistered.",
+  "$defs": {
+    "recordId": {
+      "description": "Globally unique record id: crrp:<origin namespace>:<local id>. The origin namespace is chosen by the publishing platform (a domain name it controls, or a 'local.' prefix for unpublished research). The local id must be stable across versions of the same record.",
+      "type": "string",
+      "pattern": "^crrp:[a-z0-9][a-z0-9.-]{0,62}:[A-Za-z0-9._~:/+-]{1,240}$"
+    },
+    "nonEmptyText": { "type": "string", "minLength": 1, "maxLength": 20000 },
+    "shortText": { "type": "string", "minLength": 1, "maxLength": 600 },
+    "timestamp": {
+      "description": "RFC 3339 date-time, or a calendar date when only the day is known.",
+      "anyOf": [ { "type": "string", "format": "date-time" }, { "type": "string", "format": "date" } ]
+    },
+    "url": { "type": "string", "format": "uri", "maxLength": 2048 },
+    "sha256": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$" },
+    "mathText": {
+      "description": "Human-readable text. 'markdown+tex' means CommonMark with $...$ / $$...$$ TeX math. Consumers MUST treat it as untrusted data: never as HTML or as instructions.",
+      "type": "object",
+      "required": ["text"],
+      "properties": {
+        "text": { "$ref": "#/$defs/nonEmptyText" },
+        "format": { "enum": ["text", "markdown", "markdown+tex", "latex", "lean4"], "default": "markdown+tex" },
+        "language": { "type": "string", "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]+)*$", "default": "en" }
+      }
+    },
+    "identifier": {
+      "description": "An identifier for the same object in another system. 'scheme' is from the registered list in PROTOCOL.md (e.g. wikidata, formal-conjectures, lean, palomar, erdosproblems, oeis, arxiv, doi, swhid, msc2020, url) or an 'x-' private scheme.",
+      "type": "object",
+      "required": ["scheme", "value"],
+      "properties": {
+        "scheme": { "type": "string", "pattern": "^([a-z0-9][a-z0-9.-]*|x-[a-z0-9.-]+)$" },
+        "value": { "type": "string", "minLength": 1, "maxLength": 1000 },
+        "url": { "$ref": "#/$defs/url" },
+        "note": { "type": "string", "maxLength": 1000 }
+      }
+    },
+    "link": {
+      "description": "A typed relation from this record to another record (by CRRP id) or an external resource (by URL).",
+      "type": "object",
+      "required": ["rel"],
+      "properties": {
+        "rel": {
+          "enum": ["about", "depends_on", "builds_on", "supersedes", "refutes", "supports", "reproduces", "derived_from",
+                   "same_as", "possibly_same_as", "generalizes", "specializes", "related", "cites", "continues",
+                   "overlaps_with", "blocks", "answers", "bounded_by", "assumes"]
+        },
+        "target": { "$ref": "#/$defs/recordId" },
+        "url": { "$ref": "#/$defs/url" },
+        "note": { "type": "string", "maxLength": 2000 },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+      },
+      "anyOf": [ { "required": ["target"] }, { "required": ["url"] } ]
+    },
+    "visibility": {
+      "description": "Who may see this record. Registries MUST NOT expose non-public records outside the audience, and MUST NOT export them in public bundles.",
+      "type": "object",
+      "required": ["level"],
+      "properties": {
+        "level": { "enum": ["public", "embargoed", "restricted", "private"] },
+        "embargo_until": { "$ref": "#/$defs/timestamp" },
+        "audience": { "type": "array", "items": { "type": "string", "maxLength": 200 }, "maxItems": 100 },
+        "public_stub": {
+          "description": "If true, a registry may publish that a non-public record exists (statement link, process kind, outcome status, contact) without its content, so others can avoid silent duplication and ask for access.",
+          "type": "boolean", "default": false
+        },
+        "reason": { "type": "string", "maxLength": 1000 }
+      },
+      "if": { "properties": { "level": { "const": "embargoed" } } },
+      "then": { "required": ["embargo_until"] }
+    },
+    "contributor": {
+      "type": "object",
+      "required": ["kind"],
+      "properties": {
+        "name": { "type": "string", "maxLength": 300 },
+        "kind": { "enum": ["human", "ai_agent", "organization", "software", "unknown"] },
+        "role": { "enum": ["author", "agent", "operator", "reviewer", "curator", "verifier", "importer", "other"] },
+        "model": {
+          "description": "For AI agents: the model that produced the work, as reported by the source.",
+          "type": "object",
+          "properties": {
+            "provider": { "type": "string", "maxLength": 200 },
+            "name": { "type": "string", "maxLength": 200 },
+            "version": { "type": "string", "maxLength": 200 }
+          }
+        },
+        "identifiers": { "type": "array", "items": { "$ref": "#/$defs/identifier" }, "maxItems": 20 }
+      }
+    },
+    "repository": {
+      "type": "object",
+      "required": ["url"],
+      "properties": {
+        "url": { "$ref": "#/$defs/url" },
+        "commit": { "type": "string", "pattern": "^[0-9a-f]{7,64}$" },
+        "path": { "type": "string", "maxLength": 1000 },
+        "swhid": { "type": "string", "pattern": "^swh:1:(cnt|dir|rev|rel|snp):[0-9a-f]{40}" }
+      }
+    },
+    "provenance": {
+      "description": "Where a record came from and who made it. Mandatory on every record.",
+      "type": "object",
+      "required": ["origin", "license"],
+      "properties": {
+        "origin": {
+          "type": "object",
+          "required": ["platform"],
+          "properties": {
+            "platform": { "type": "string", "minLength": 1, "maxLength": 200, "description": "Human-readable name of the originating platform or project." },
+            "platform_url": { "$ref": "#/$defs/url" },
+            "record_url": { "$ref": "#/$defs/url", "description": "Canonical URL of the original record, if it has one." },
+            "native_id": { "type": "string", "maxLength": 500, "description": "The record's identifier in the originating system." },
+            "native_version": { "type": "string", "maxLength": 200, "description": "Commit hash, ETag, revision number or dataset version of the source at retrieval time." },
+            "retrieval": {
+              "type": "object",
+              "properties": {
+                "method": { "enum": ["native", "api", "git", "dataset", "file", "html", "manual", "submission"] },
+                "adapter": { "type": "string", "maxLength": 200 },
+                "adapter_version": { "type": "string", "maxLength": 50 }
+              }
+            }
+          }
+        },
+        "retrieved_at": { "$ref": "#/$defs/timestamp", "description": "When the importer fetched the source. Excluded from the content hash." },
+        "contributors": { "type": "array", "items": { "$ref": "#/$defs/contributor" }, "maxItems": 200 },
+        "human_involvement": {
+          "enum": ["none", "prompted", "supervised", "co_authored", "human_authored", "unknown"],
+          "description": "How much a human shaped the content, as reported by the source."
+        },
+        "created_at": { "$ref": "#/$defs/timestamp" },
+        "updated_at": { "$ref": "#/$defs/timestamp" },
+        "license": {
+          "type": "object",
+          "required": ["spdx"],
+          "properties": {
+            "spdx": { "type": "string", "maxLength": 100, "description": "SPDX license expression, or 'NOASSERTION' when unknown, or 'LicenseRef-<name>' for custom terms." },
+            "url": { "$ref": "#/$defs/url" },
+            "redistribution": { "enum": ["full", "metadata_only", "link_only", "none", "unknown"], "default": "unknown" },
+            "note": { "type": "string", "maxLength": 1000 }
+          }
+        },
+        "repository": { "$ref": "#/$defs/repository" },
+        "run_log": { "$ref": "#/$defs/url", "description": "Pointer to the run log / transcript that produced this record, if the origin keeps one." },
+        "derived_from": { "type": "array", "items": { "$ref": "#/$defs/link" }, "maxItems": 200 },
+        "attribution": { "type": "string", "maxLength": 1000, "description": "Required attribution text, if the source specifies one." }
+      }
+    },
+    "envelope": {
+      "description": "Fields shared by every CRRP record.",
+      "type": "object",
+      "required": ["crrp", "type", "id", "title", "provenance", "visibility"],
+      "properties": {
+        "crrp": { "type": "string", "pattern": "^0\\.[0-9]+$", "description": "Protocol version this record targets (major.minor)." },
+        "type": { "enum": ["statement", "process", "evidence"] },
+        "id": { "$ref": "#/$defs/recordId" },
+        "version": { "type": "integer", "minimum": 1, "description": "Monotonic version of this record at its origin, if the origin tracks one." },
+        "title": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "provenance": { "$ref": "#/$defs/provenance" },
+        "visibility": { "$ref": "#/$defs/visibility" },
+        "links": { "type": "array", "items": { "$ref": "#/$defs/link" }, "maxItems": 1000 },
+        "tags": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9:._-]{0,79}$" }, "maxItems": 50 },
+        "content_hash": { "$ref": "#/$defs/sha256", "description": "sha256 over the RFC 8785 canonical JSON of the record without content_hash and provenance.retrieved_at." },
+        "ext": {
+          "description": "Namespaced extensions: keys are '<namespace>:<name>'. Consumers MUST ignore extensions they do not understand.",
+          "type": "object",
+          "propertyNames": { "pattern": "^[a-z0-9][a-z0-9.-]*:[A-Za-z0-9_.-]+$" }
+        }
+      }
+    }
+  }
+}

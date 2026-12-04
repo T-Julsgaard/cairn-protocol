@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:crrp:0.1:statement",
+  "title": "CRRP v0.1 Statement record",
+  "description": "Identifies a mathematical question, conjecture, theorem or problem. A statement record says WHAT is being asked; it never asserts that anything is proved (that is the job of evidence records).",
+  "type": "object",
+  "allOf": [ { "$ref": "urn:crrp:0.1:common#/$defs/envelope" } ],
+  "required": ["statement", "statement_kind"],
+  "properties": {
+    "crrp": true, "type": { "const": "statement" }, "id": true, "version": true, "title": true, "provenance": true,
+    "visibility": true, "links": true, "tags": true, "content_hash": true, "ext": true,
+    "statement_kind": { "enum": ["open_problem", "conjecture", "question", "theorem", "lemma", "definition", "construction_task", "optimization_problem", "benchmark_problem", "other"] },
+    "statement": { "$ref": "urn:crrp:0.1:common#/$defs/mathText", "description": "The canonical statement as given by the origin." },
+    "summary": { "$ref": "urn:crrp:0.1:common#/$defs/shortText", "description": "One-paragraph plain-language summary suitable for agent context." },
+    "alternative_formulations": {
+      "type": "array", "maxItems": 50,
+      "items": {
+        "type": "object", "required": ["statement", "relation"],
+        "properties": {
+          "statement": { "$ref": "urn:crrp:0.1:common#/$defs/mathText" },
+          "relation": { "enum": ["equivalent", "equivalent_claimed", "stronger", "weaker", "special_case", "generalization", "reformulation", "formalization"] },
+          "justification": { "type": "string", "maxLength": 4000 },
+          "source": { "$ref": "urn:crrp:0.1:common#/$defs/url" }
+        }
+      }
+    },
+    "identifiers": { "type": "array", "items": { "$ref": "urn:crrp:0.1:common#/$defs/identifier" }, "maxItems": 100 },
+    "formalizations": {
+      "description": "Formal statements (e.g. a Lean declaration). Presence of a formalization says nothing about whether it is proved; that is an evidence record.",
+      "type": "array", "maxItems": 50,
+      "items": {
+        "type": "object", "required": ["system"],
+        "properties": {
+          "system": { "enum": ["lean4", "lean3", "coq", "isabelle", "hol-light", "metamath", "mizar", "agda", "other"] },
+          "declaration": { "type": "string", "maxLength": 500 },
+          "module": { "type": "string", "maxLength": 500 },
+          "repository": { "$ref": "urn:crrp:0.1:common#/$defs/repository" },
+          "statement_hash": { "type": "string", "maxLength": 200, "description": "A semantic or syntactic hash of the formal statement, with its scheme prefix (e.g. 'x-lean-type-hash:...'). Equality of such hashes is strong evidence of identical formal statements; inequality is not evidence of difference." },
+          "library_versions": { "type": "array", "items": { "type": "object", "required": ["name"], "properties": { "name": { "type": "string" }, "version": { "type": "string" } } } },
+          "fidelity": { "enum": ["faithful_claimed", "faithful_reviewed", "partial", "variant", "unknown"], "default": "unknown" },
+          "url": { "$ref": "urn:crrp:0.1:common#/$defs/url" }
+        }
+      }
+    },
+    "subject": {
+      "type": "object",
+      "properties": {
+        "msc2020": { "type": "array", "items": { "type": "string", "pattern": "^[0-9]{2}([A-Z]([0-9]{2}|xx))?$|^[0-9]{2}-[0-9]{2}$" }, "maxItems": 20 },
+        "keywords": { "type": "array", "items": { "type": "string", "maxLength": 100 }, "maxItems": 50 },
+        "discipline": { "type": "string", "default": "mathematics", "maxLength": 100 }
+      }
+    },
+    "assumptions": { "type": "array", "items": { "type": "string", "maxLength": 4000 }, "maxItems": 100 },
+    "status": { "$ref": "#/$defs/statusEntry" },
+    "status_history": { "type": "array", "items": { "$ref": "#/$defs/statusEntry" }, "maxItems": 500 },
+    "references": {
+      "type": "array", "maxItems": 500,
+      "items": {
+        "type": "object", "required": ["citation"],
+        "properties": {
+          "citation": { "type": "string", "maxLength": 2000 },
+          "url": { "$ref": "urn:crrp:0.1:common#/$defs/url" },
+          "identifiers": { "type": "array", "items": { "$ref": "urn:crrp:0.1:common#/$defs/identifier" } }
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "patternProperties": { "^x-": true },
+  "$defs": {
+    "statusEntry": {
+      "description": "A status as REPORTED by a named source at a point in time. Registries keep every reported status; they do not overwrite one source's status with another's.",
+      "type": "object", "required": ["value"],
+      "properties": {
+        "value": { "enum": ["open", "proved", "disproved", "solved", "partially_solved", "falsified_variant", "independent", "ill_posed", "unknown"] },
+        "as_of": { "$ref": "urn:crrp:0.1:common#/$defs/timestamp" },
+        "reported_by": { "type": "string", "maxLength": 300 },
+        "evidence": { "type": "array", "items": { "$ref": "urn:crrp:0.1:common#/$defs/recordId" } },
+        "note": { "type": "string", "maxLength": 4000 }
+      }
+    }
+  }
+}

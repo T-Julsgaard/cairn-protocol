@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:crrp:0.1:bundle",
+  "title": "CRRP v0.1 bundle manifest",
+  "description": "manifest.json of a portable CRRP bundle: a directory (or .tar/.zip of one) containing manifest.json and records.jsonl (one canonical-JSON record per line, sorted by id). A bundle is self-describing and can be archived, mirrored, diffed and re-imported without the registry that produced it.",
+  "type": "object",
+  "required": ["crrp", "bundle_id", "created_at", "publisher", "record_count", "records_sha256", "visibility_ceiling"],
+  "properties": {
+    "crrp": { "type": "string", "pattern": "^0\\.[0-9]+$" },
+    "bundle_id": { "type": "string", "minLength": 1, "maxLength": 300 },
+    "created_at": { "type": "string", "format": "date-time" },
+    "publisher": { "type": "object", "required": ["name"], "properties": { "name": { "type": "string" }, "url": { "type": "string", "format": "uri" } } },
+    "description": { "type": "string", "maxLength": 4000 },
+    "record_count": { "type": "integer", "minimum": 0 },
+    "counts_by_type": { "type": "object", "additionalProperties": { "type": "integer", "minimum": 0 } },
+    "records_sha256": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$", "description": "sha256 of the exact bytes of records.jsonl." },
+    "visibility_ceiling": { "enum": ["public", "embargoed", "restricted", "private"], "description": "The most sensitive visibility level present in the bundle. A public bundle has ceiling 'public' and contains only public records." },
+    "origins": { "type": "array", "items": { "type": "string" }, "description": "Origin namespaces present." },
+    "since": { "type": "string", "description": "If this is an incremental bundle: the cursor/time it starts after." },
+    "previous_bundle": { "type": "object", "properties": { "bundle_id": { "type": "string" }, "records_sha256": { "type": "string" } } },
+    "license_summary": { "type": "object", "additionalProperties": { "type": "integer" } },
+    "removed_count": { "type": "integer", "minimum": 0, "description": "Incremental bundles: number of tombstones in removed.jsonl." },
+    "removed_sha256": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$", "description": "sha256 of removed.jsonl: one canonical-JSON tombstone {id, removed_at} per line for records removed since the previous bundle. Importers mark those records removed (never delete them)." },
+    "decision_count": { "type": "integer", "minimum": 0, "description": "Number of curator decisions in decisions.jsonl." },
+    "decisions_sha256": { "type": "string", "pattern": "^sha256:[0-9a-f]{64}$", "description": "sha256 of the exact bytes of decisions.jsonl: one canonical-JSON curator decision per line ({a, b, decision: confirmed|rejected, decided_by, method, reasons, decided_at}), covering only pairs whose two records are both in the bundle." }
+  },
+  "additionalProperties": false,
+  "patternProperties": { "^x-": true }
+}

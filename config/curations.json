@@ -1,0 +1,19 @@
+{
+  "$comment": "Human/curator decisions on statement matches. Machine matching only proposes; equivalence decided here is recorded with who decided and why. Text-only matches never merge problems without such a decision.",
+  "matches": [
+    {
+      "a": "crrp:theoremdb.org:apn-permutation-f256",
+      "b": "crrp:local.apn8:statement",
+      "decision": "confirmed",
+      "decided_by": "cairn-maintainer (Claude, autonomous build, 2026-12-02)",
+      "rationale": "Both ask for a permutation of a 256-element binary vector space / F_{2^8} with differential uniformity 2. F_{2^8} and F_2^8 are the same additive group, and APN depends only on addition, so the questions are identical."
+    },
+    {
+      "a": "crrp:example.org:statement/apn-permutation-dim-8",
+      "b": "crrp:theoremdb.org:apn-permutation-f256",
+      "decision": "confirmed",
+      "decided_by": "cairn-maintainer (Claude, autonomous build, 2026-12-02)",
+      "rationale": "Protocol example statement written for the same question (APN permutation of F_2^8)."
+    }
+  ]
+}

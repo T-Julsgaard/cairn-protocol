@@ -1,0 +1,32 @@
+{
+  "name": "cairn-protocol",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cairn: shared memory for AI-assisted mathematics research. An open record format (CRRP) for problems, attempts, dead ends and evidence, plus a reference registry with an MCP server for agents.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "cairn": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 \"test/*.test.js\"",
+    "doctor": "node src/cli.js doctor",
+    "validate": "node src/cli.js validate protocol/examples",
+    "sync": "node src/cli.js sync",
+    "serve": "node src/cli.js serve",
+    "mcp": "node src/mcp/server.js",
+    "demo": "node scripts/agent-demo.js"
+  },
+  "keywords": [
+    "mathematics",
+    "research",
+    "ai-agents",
+    "mcp",
+    "interoperability",
+    "open-problems",
+    "provenance"
+  ]
+}

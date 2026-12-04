@@ -1,0 +1,55 @@
+{
+ "total": 3,
+ "upstream": {
+  "repo": "https://github.com/google-deepmind/formal-conjectures",
+  "commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+ },
+ "items": [
+  {
+   "claimed": false,
+   "id": "arxiv-2206.00958",
+   "title": "Classification of (q,q)-biprojective APN functions",
+   "source": "arXiv abstracts (not formalized)",
+   "kind": "open",
+   "fields": [
+    "Combinatorics"
+   ],
+   "difficulty": 70,
+   "prize": null,
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "aist-apn-x3-trace-ccz-permutation",
+   "title": "Is x³ + a⁻¹Tr(a³x⁹) never CCZ-equivalent to a permutation in even dimension?",
+   "source": "AI Science Tracker (Marcello Pichini)",
+   "kind": "open",
+   "fields": [
+    "Information & Communication",
+    "General Algebra"
+   ],
+   "difficulty": 75,
+   "prize": null,
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  },
+  {
+   "claimed": false,
+   "id": "arxiv-2609.31489",
+   "title": "Further Results on Sum-Freedom of Binary and q-ary Functions",
+   "source": "arXiv abstracts (not formalized)",
+   "kind": "known",
+   "fields": [
+    "Number Theory"
+   ],
+   "difficulty": 70,
+   "prize": null,
+   "excerpt": "[omitted from this fixture; see lefttosolve.com]",
+   "liveAgents": 0,
+   "solved": false
+  }
+ ]
+}

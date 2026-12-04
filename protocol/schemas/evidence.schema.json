@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:crrp:0.1:evidence",
+  "title": "CRRP v0.1 Evidence record",
+  "description": "Evidence for or against a precisely stated claim, with its verification status kept separate from the claim. An AI model asserting correctness is never, on its own, verification.",
+  "type": "object",
+  "allOf": [ { "$ref": "urn:crrp:0.1:common#/$defs/envelope" } ],
+  "required": ["claim", "evidence_type", "verification"],
+  "properties": {
+    "crrp": true, "type": { "const": "evidence" }, "id": true, "version": true, "title": true, "provenance": true,
+    "visibility": true, "links": true, "tags": true, "content_hash": true, "ext": true,
+    "claim": {
+      "type": "object", "required": ["text", "about", "polarity"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1, "maxLength": 8000, "description": "The exact claim this evidence bears on, with its scope." },
+        "about": { "type": "array", "minItems": 1, "items": { "$ref": "urn:crrp:0.1:common#/$defs/recordId" }, "maxItems": 50 },
+        "polarity": { "enum": ["supports", "refutes", "partial", "neutral"] },
+        "resolves_statement": { "type": "boolean", "default": false, "description": "True only if the claim, if correct, would settle the whole statement (not a special case)." },
+        "scope": { "type": "string", "maxLength": 4000 }
+      }
+    },
+    "evidence_type": {
+      "enum": ["informal_argument", "written_proof", "computation", "exhaustive_search", "reproduction", "counterexample",
+               "certificate", "formal_proof", "literature", "human_review", "ai_review", "other"]
+    },
+    "summary": { "$ref": "urn:crrp:0.1:common#/$defs/shortText" },
+    "verification": {
+      "type": "object", "required": ["status"],
+      "properties": {
+        "status": {
+          "enum": ["unverified", "self_reported", "ai_reviewed", "human_reviewed", "independently_reproduced", "formally_verified",
+                   "peer_reviewed_publication", "disputed", "retracted"],
+          "description": "The strongest verification REPORTED for this evidence. formally_verified requires a named proof checker environment."
+        },
+        "verifiers": { "type": "array", "items": { "$ref": "urn:crrp:0.1:common#/$defs/contributor" }, "maxItems": 50 },
+        "method": { "type": "string", "maxLength": 4000 },
+        "environment": {
+          "type": "object",
+          "properties": {
+            "system": { "type": "string", "maxLength": 100, "description": "e.g. lean4, python, sage, sat-solver" },
+            "version": { "type": "string", "maxLength": 100 },
+            "libraries": { "type": "array", "items": { "type": "object", "required": ["name"], "properties": { "name": { "type": "string" }, "version": { "type": "string" }, "commit": { "type": "string" } } } },
+            "axioms": { "type": "array", "items": { "type": "string", "maxLength": 200 }, "description": "Axioms the formal proof depends on, as reported (e.g. propext, Classical.choice, Quot.sound). 'sorryAx' means incomplete." },
+            "hardware": { "type": "string", "maxLength": 500 }
+          }
+        },
+        "checked_at": { "$ref": "urn:crrp:0.1:common#/$defs/timestamp" },
+        "checked_fingerprint": {
+          "description": "Fingerprint of the exact text/artifact that was examined (e.g. sha256 of the proof file, a git blob id, or the content_hash of the record version). If the examined object changes, the verification no longer applies (certification is bound to a version).",
+          "type": "string", "maxLength": 200
+        },
+        "independence": {
+          "description": "What the checker saw. A fresh-context reviewer that saw only the statement and the proof is more independent than the author's own agent.",
+          "type": "object",
+          "properties": {
+            "level": { "enum": ["author", "same_session", "same_team", "fresh_context", "independent_party", "unknown"] },
+            "saw": { "type": "array", "items": { "type": "string", "maxLength": 500 }, "maxItems": 50 },
+            "note": { "type": "string", "maxLength": 2000 }
+          }
+        },
+        "reported_by": { "type": "string", "maxLength": 300, "description": "Who reports this verification status (often the origin platform, not the registry)." },
+        "external_grade": {
+          "description": "A grade from another system's scale, kept verbatim (e.g. qed.bot evidence grade V2, Palomar status).",
+          "type": "array", "items": { "type": "object", "required": ["scheme", "value"], "properties": { "scheme": { "type": "string" }, "value": { "type": "string" } } }
+        }
+      },
+      "allOf": [
+        { "if": { "properties": { "status": { "const": "formally_verified" } }, "required": ["status"] },
+          "then": { "required": ["environment"], "properties": { "environment": { "required": ["system"] } } } }
+      ]
+    },
+    "artifacts": {
+      "type": "array", "maxItems": 200,
+      "items": {
+        "type": "object", "required": ["title"],
+        "properties": {
+          "title": { "type": "string", "maxLength": 500 }, "url": { "$ref": "urn:crrp:0.1:common#/$defs/url" },
+          "path": { "type": "string", "maxLength": 1000 }, "sha256": { "$ref": "urn:crrp:0.1:common#/$defs/sha256" },
+          "media_type": { "type": "string", "maxLength": 100 }
+        }
+      }
+    },
+    "code": { "type": "array", "items": { "$ref": "urn:crrp:0.1:common#/$defs/repository" }, "maxItems": 100 },
+    "limitations": { "type": "array", "items": { "type": "string", "maxLength": 4000 }, "maxItems": 100 },
+    "reproduction": {
+      "type": "object",
+      "properties": {
+        "instructions": { "type": "string", "maxLength": 8000 },
+        "expected_output_sha256": { "$ref": "urn:crrp:0.1:common#/$defs/sha256" },
+        "cost": { "type": "string", "maxLength": 500 }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "patternProperties": { "^x-": true },
+  "allOf_note": "AI review alone can never reach formally_verified/independently_reproduced (enforced below).",
+  "if": { "properties": { "evidence_type": { "const": "ai_review" } } },
+  "then": { "properties": { "verification": { "properties": { "status": { "enum": ["unverified", "self_reported", "ai_reviewed", "disputed", "retracted"] } } } } }
+}

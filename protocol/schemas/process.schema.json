@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:crrp:0.1:process",
+  "title": "CRRP v0.1 Process record",
+  "description": "One unit of investigation: an approach, attempt, experiment, obstacle, refutation, reassessment, open question or suggested next step. Designed so another agent can learn what was tried, in what exact scope, why it stopped, and what would change the conclusion, without reading transcripts. Negative-result fields are aligned with the Portolan Negative-Results Record (outcome class, failure mode, applicability, invalidators, untried branches).",
+  "type": "object",
+  "allOf": [ { "$ref": "urn:crrp:0.1:common#/$defs/envelope" } ],
+  "required": ["process_kind", "about", "summary", "outcome"],
+  "properties": {
+    "crrp": true, "type": { "const": "process" }, "id": true, "version": true, "title": true, "provenance": true,
+    "visibility": true, "links": true, "tags": true, "content_hash": true, "ext": true,
+    "process_kind": {
+      "enum": ["approach", "attempt", "hypothesis", "experiment", "finding", "obstacle", "refutation",
+               "search_space_reduction", "open_question", "next_step", "reassessment", "literature_review", "other"]
+    },
+    "about": {
+      "description": "Statement records this investigation addresses. Use crrp ids; unresolved references may use a URL link instead.",
+      "type": "array", "minItems": 1, "maxItems": 50,
+      "items": { "$ref": "urn:crrp:0.1:common#/$defs/recordId" }
+    },
+    "summary": { "$ref": "urn:crrp:0.1:common#/$defs/shortText", "description": "What was done, in at most 600 characters. This is what agents see first." },
+    "lesson": { "type": "string", "maxLength": 600, "description": "The single most useful thing a future investigator should know (e.g. 'Quadratic seeds cannot yield permutations by rank-one switching; do not retry')." },
+    "method": {
+      "type": "object",
+      "properties": {
+        "description": { "type": "string", "maxLength": 8000 },
+        "techniques": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{0,79}$" }, "maxItems": 30, "description": "Normalized technique tags (see PROTOCOL.md vocabulary), used for overlap detection." }
+      }
+    },
+    "scope": {
+      "description": "EXACTLY what was covered. A failed approach is only evidence within this scope (guards against over-generalizing negative results).",
+      "type": "object",
+      "properties": {
+        "coverage": { "type": "string", "maxLength": 4000 },
+        "restrictions": { "type": "array", "items": { "type": "string", "maxLength": 2000 }, "maxItems": 100 },
+        "assumptions": { "type": "array", "items": { "type": "string", "maxLength": 2000 }, "maxItems": 100 },
+        "parameters": { "type": "object" },
+        "exhaustive": { "type": "boolean", "description": "True only if the stated scope was searched exhaustively." }
+      }
+    },
+    "outcome": {
+      "type": "object", "required": ["status"],
+      "properties": {
+        "status": { "enum": ["planned", "active", "succeeded", "partial", "failed", "abandoned", "superseded", "inconclusive", "blocked", "refuted"] },
+        "reason": { "type": "string", "maxLength": 4000, "description": "Why it ended this way. Required in spirit for failed/abandoned/blocked." },
+        "failure_mode": {
+          "enum": ["obstruction_proved", "counterexample_found", "search_exhausted", "resource_limit", "error_found", "subsumed_by_prior_work",
+                   "not_novel", "unpromising", "out_of_scope", "tooling_limit", "unknown"]
+        },
+        "applicability": { "type": "string", "maxLength": 4000, "description": "Conditions under which this outcome transfers to other investigations." },
+        "invalidators": { "type": "array", "items": { "type": "string", "maxLength": 2000 }, "maxItems": 50, "description": "Discoveries that would overturn or reopen this outcome." },
+        "untried_branches": { "type": "array", "items": { "type": "string", "maxLength": 2000 }, "maxItems": 100 },
+        "revisit_if": { "type": "string", "maxLength": 2000 },
+        "decided_at": { "$ref": "urn:crrp:0.1:common#/$defs/timestamp" }
+      },
+      "if": { "properties": { "status": { "enum": ["failed", "abandoned", "blocked", "refuted"] } } },
+      "then": { "required": ["reason"] }
+    },
+    "findings": {
+      "type": "array", "maxItems": 200,
+      "items": {
+        "type": "object", "required": ["text"],
+        "properties": {
+          "text": { "type": "string", "maxLength": 4000 },
+          "kind": { "enum": ["result", "partial_result", "observation", "counterexample", "reduction", "negative", "conjecture"] },
+          "evidence": { "type": "array", "items": { "$ref": "urn:crrp:0.1:common#/$defs/recordId" } }
+        }
+      }
+    },
+    "obstacles": {
+      "type": "array", "maxItems": 100,
+      "items": { "type": "object", "required": ["text"], "properties": { "text": { "type": "string", "maxLength": 4000 }, "kind": { "enum": ["mathematical", "computational", "tooling", "literature", "other"] } } }
+    },
+    "search_space": {
+      "type": "object",
+      "properties": {
+        "description": { "type": "string", "maxLength": 4000 },
+        "before": { "type": "string", "maxLength": 1000 },
+        "after": { "type": "string", "maxLength": 1000 },
+        "basis": { "type": "string", "maxLength": 4000 }
+      }
+    },
+    "open_questions": { "type": "array", "items": { "type": "string", "maxLength": 4000 }, "maxItems": 100 },
+    "next_steps": {
+      "type": "array", "maxItems": 100,
+      "items": { "type": "object", "required": ["text"], "properties": { "text": { "type": "string", "maxLength": 4000 }, "priority": { "enum": ["high", "medium", "low"] }, "status": { "enum": ["proposed", "taken", "done", "dropped"] } } }
+    },
+    "code": { "type": "array", "items": { "$ref": "urn:crrp:0.1:common#/$defs/repository" }, "maxItems": 100 },
+    "resources": {
+      "type": "object",
+      "properties": {
+        "cpu_hours": { "type": "number", "minimum": 0 }, "wall_hours": { "type": "number", "minimum": 0 },
+        "gpu_hours": { "type": "number", "minimum": 0 }, "tokens": { "type": "integer", "minimum": 0 },
+        "note": { "type": "string", "maxLength": 2000 }
+      }
+    },
+    "started_at": { "$ref": "urn:crrp:0.1:common#/$defs/timestamp" },
+    "ended_at": { "$ref": "urn:crrp:0.1:common#/$defs/timestamp" },
+    "documents": {
+      "description": "Full write-ups, logs or transcripts for detail-on-demand. Agents should not need them for a first decision.",
+      "type": "array", "maxItems": 500,
+      "items": {
+        "type": "object", "required": ["title"],
+        "properties": {
+          "title": { "type": "string", "maxLength": 500 },
+          "url": { "$ref": "urn:crrp:0.1:common#/$defs/url" },
+          "path": { "type": "string", "maxLength": 1000 },
+          "media_type": { "type": "string", "maxLength": 100 },
+          "sha256": { "$ref": "urn:crrp:0.1:common#/$defs/sha256" }
+        }
+      }
+    }
+  },
+  "additionalProperties": false,
+  "patternProperties": { "^x-": true }
+}

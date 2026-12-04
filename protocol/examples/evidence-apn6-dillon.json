@@ -1,0 +1,26 @@
+{
+  "crrp": "0.1",
+  "type": "evidence",
+  "id": "crrp:example.org:evidence/apn6-permutation-exists",
+  "title": "An APN permutation exists in dimension 6",
+  "claim": {
+    "text": "There is an APN permutation of F_2^6 (CCZ-equivalent to the Kim function).",
+    "about": ["crrp:example.org:statement/apn-permutation-dim-8"],
+    "polarity": "neutral",
+    "resolves_statement": false,
+    "scope": "Dimension 6 only; context for the dimension-8 question, not evidence about it."
+  },
+  "evidence_type": "literature",
+  "summary": "Published construction (Browning, Dillon, McQuistan, Wolfe 2010), widely re-verified computationally.",
+  "verification": {
+    "status": "peer_reviewed_publication",
+    "reported_by": "example"
+  },
+  "limitations": ["Says nothing directly about dimension 8."],
+  "provenance": {
+    "origin": { "platform": "CRRP examples", "retrieval": { "method": "manual" } },
+    "license": { "spdx": "CC0-1.0", "redistribution": "full" }
+  },
+  "visibility": { "level": "public" },
+  "tags": ["example"]
+}

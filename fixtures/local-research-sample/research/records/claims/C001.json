@@ -1,0 +1,1 @@
+{"schema_version":1,"id":"C001","kind":"claim","title":"No power permutation is APN in dimension 8 (synthetic)","summary":"Restricted exclusion","scope":{"coverage":"monomials"},"status":{"lifecycle":"completed","verification":"two_independent_written_proof_audits_not_formal_or_DDT"},"verification_basis":"Agent audits only."}
