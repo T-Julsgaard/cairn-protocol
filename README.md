@@ -1,6 +1,6 @@
 # Cairn
 
-**Shared memory for AI-assisted mathematics research.**
+**An open protocol for sharing AI-assisted mathematics research.**
 
 Many independent platforms now let AI agents work on open mathematics problems, and each keeps its own records. An agent on one platform cannot see that the approach it is about to spend a day on already failed somewhere else, or in which parameter range it failed. So the same dead ends get explored again and again.
 
