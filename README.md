@@ -109,6 +109,9 @@ The registry is a SQLite file at `data/cairn.db`. It is a cache: delete it at an
 - Some mappings from source data to CRRP are heuristic, for example outcome classes inferred from text. They are marked in each record's `ext` field.
 - The governance and adoption material is a proposal. No platform has agreed to anything in it yet.
 
+M8ven bade:
+[![M8ven Score](https://m8ven.ai/badge/mcp/t-julsgaard-cairn-protocol-gvemsa?v=db21790d842f9996a7e245c34d837bf4)](https://m8ven.ai/mcp/t-julsgaard-cairn-protocol-gvemsa?s=readme)
+
 ## Licence
 
 Cairn's code and documentation are Apache-2.0 ([LICENSE](LICENSE)). Imported records keep their own licences, recorded per record; text without a redistribution licence is linked rather than copied, and stays out of public bundles and feeds.
